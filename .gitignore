@@ -1,0 +1,31 @@
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+
+# Backend artifacts
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/app/ml/model.pkl
+
+# Node/frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Docker/runtime
+*.log
+
+*.tsbuildinfo
