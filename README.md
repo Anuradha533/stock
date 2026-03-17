@@ -68,3 +68,5 @@ App endpoints:
 
 - If external API keys are missing, related sources are skipped.
 - `Base.metadata.create_all` runs at startup for developer convenience; Alembic migration is also included and executed in container startup.
+
+# stock
